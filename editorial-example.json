@@ -1,0 +1,14 @@
+[
+  {
+    "id": "example-001",
+    "date": "2026-12-08",
+    "category": "tn",
+    "title_en": "Replace with a verified headline",
+    "title_ta": "சரிபார்க்கப்பட்ட தலைப்பை இடவும்",
+    "summary_en": "Replace with an independently written summary.",
+    "summary_ta": "சுயமாக எழுதப்பட்ட சுருக்கத்தை இடவும்.",
+    "source": "Tamil Nadu Government",
+    "url": "https://www.tn.gov.in/",
+    "approved": false
+  }
+]

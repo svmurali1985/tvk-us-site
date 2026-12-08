@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tvk-us.com/sitemap.xml

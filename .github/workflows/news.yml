@@ -1,0 +1,25 @@
+name: Publish approved news
+on:
+  schedule:
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: approved-news
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/publish_news.py
+      - name: Commit changed content
+        run: |
+          git add public/data/news.json
+          if ! git diff --cached --quiet; then
+            git config user.name "tvk-us editorial automation"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Publish approved news"
+            git push
+          fi
